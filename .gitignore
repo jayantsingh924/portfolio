@@ -1,0 +1,12 @@
+# Original CV drop — the canonical copy lives at assets/Jayant_Singh_CV.pdf
+# (same content, URL-safe filename). Kept out of the repo to avoid a duplicate.
+Jayant_Singh_CV_Latest*.pdf
+
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
